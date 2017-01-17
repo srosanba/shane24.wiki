@@ -1,4 +1,4 @@
-Statement from ReadMe: 
+ReadMe description: 
 
 Revisit hybrid approach for stacked bar charts.
 
