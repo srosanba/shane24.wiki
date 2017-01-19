@@ -16,3 +16,4 @@ Stacked bar charts stink. Many authors have addressed the topic. The goal of thi
 
 [Generic chart choosing write-up](https://blog.hubspot.com/marketing/data-visualization-choosing-chart#sm.0001qz25swa14d53rjn1yufeuror1)
 
+In addition to these web pages, material will be taken from several books: Tufte, Few, Knaflic, Berinato, Robbins, etc. 
