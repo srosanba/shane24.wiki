@@ -7,3 +7,5 @@ Per JW: There is a dataset with lots of metadata from red sector studies (includ
 ## Pre-24 write-up:
 
 Visualization of metadata is a bit of a misnomer. Sounds more like tabulation of metadata. Feels like the eventual result of such a report would be perceived as calling folks out for not following ADaM standards. Because that would be a fun message to deliver. 
+
+Editorializing aside, the initial task would be to spend a day playing with metadata to see what's there. 
