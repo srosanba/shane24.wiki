@@ -1,8 +1,8 @@
-ReadMe description: 
+## ReadMe description: 
 
 Revisit hybrid approach for stacked bar charts.
 
-Pre-24 write-up:
+## Pre-24 write-up:
 
 Stacked bar charts stink. Many authors have addressed the topic. The goal of this undertaking would be to gather the collective wisdom together in one write-up and then figure out how to use SAS to generate each of the suggested alternatives. 
 
