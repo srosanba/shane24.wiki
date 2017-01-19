@@ -1,0 +1,18 @@
+## ReadMe description:
+
+Learn to use StatRep, the SAS-promoted package for producing papers that contain text, code, and results all in one file. 
+
+## Pre-24 write-up:
+
+StatRep is a LaTeX-based package for creating documents that include text, code, and results all in one file. The process involves writing/formatting the text in LaTeX (i.e., a programming language). 
+
+1. You embed all of the SAS code within the LaTeX file but use special syntax to selectively display only the desired subset of the SAS code in the document. 
+1. You compile the file to generate a preliminary document and a SAS program. 
+1. You then run the SAS program to generate the outputs. 
+1. Finally you recompile the file to pull in the outputs. 
+
+Applications would include:
+
+1. Writing conference papers.
+1. Writing articles for publication.
+
