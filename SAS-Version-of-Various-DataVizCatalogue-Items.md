@@ -6,7 +6,7 @@ SAS version of something else from http://www.datavizcatalogue.com/
 
 JW says: Maybe start with a list of the items on that catalogue web page and document how they can be created in SAS. That would actually be a really useful paper/resource (maybe a 1 page printable cheatsheet?). “A guide to advanced charting in SAS version X”
 
-## How to create in SAS
+## How to Create in SAS's ODS Graphics
 
 1. Arc Diagram  
   a. No built-in functionality. Would likely need to combine data manipulation with SGPLOT's SCATTER and SERIES statements.
