@@ -27,29 +27,29 @@ JW says: Maybe start with a list of the items on that catalogue web page and doc
 1. Calendar  
   a. No built-in functionality. Perhaps annotate?
 1. Candlestick Chart  
-  a. 
+  a. Use SGPLOT's HIGHLOW statement multiple times.
 1. Chord Diagram  
-  a. 
+  a. Use SGPLOT's SERIES statement with separate statements for outer circle and links.
 1. Choropleth Map  
-  a. 
+  a. Use SGPLOT's POLYGON statement.
 1. Circle Packing  
-  a. 
+  a. Use SGPLOT'S BUBBLE statement with data manipulation to size and position the circles.
 1. Connection Map  
-  a. 
+  a. Use SGPLOT's POLYGON (map) and SERIES (connections) statements.
 1. Density Plot  
   a. Use SGPLOT's DENSITY statement. 
 1. Donut Chart  
-  a. 
+  a. Use GTL's PIECHART statement with a filled circle annotated over the top of it. 
 1. Dot Map  
-  a. 
+  a. Use SGPLOT's POLYGON (map) and SCATTER (dots) statements.
 1. Dot Matrix Chart  
-  a. 
+  a. Use SGPLOT's SCATTER statement with data manipulation to determine the position/coloring.
 1. Error Bars  
   a. Use SGPLOT's SCATTER statement with YERRORLOWER/YERRORLOWER.
 1. Flow Chart  
-  a. 
+  a. No built-in functionality. Brett's macro and Sanjay's blog post are the two approaches I'm aware of.
 1. Flow Map  
-  a. 
+  a. Use SGPLOT's POLYGON (map) and VECTOR (flows) statements. 
 1. Gantt Chart  
   a. 
 1. Heatmap  
