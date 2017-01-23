@@ -10,35 +10,35 @@ JW says: Maybe start with a list of the items on that catalogue web page and doc
 
 Chart Type | SAS Approach
 --- | --- 
-Arc Diagram | No built-in functionality. Would likely need to combine data manipulation with SGPLOT's SCATTER and SERIES statements.
-Area Graph | Use SGPLOT's SERIES (line) and BAND (fill) statements.
-Bar Chart | Use SGPLOT's VBAR or HBAR statement.
-Box and Whisker Plot | Use SGPLOT's VBOX or HBOX statement.
+Arc Diagram | No built-in functionality. Could finesse with data manipulation, SGPLOT SCATTER and SERIES.
+Area Graph | SGPLOT SERIES (line) and BAND (fill).
+Bar Chart | SGPLOT VBAR or HBAR.
+Box and Whisker Plot | SGPLOT VBOX or HBOX.
 Brainstorm | No built-in functionality. Perhaps annotate?
-Bubble Chart | Use SGPLOT's BUBBLE statement.
-Bubble Map | Use SGPLOT's POLYGON (map) and BUBBLE (bubbles) statements.
-Bullet Graph | Use SGPLOT's HIGHLOW statement with separate statements for each color or thickness.
+Bubble Chart | SGPLOT BUBBLE.
+Bubble Map | SGPLOT POLYGON (map) and BUBBLE (bubbles).
+Bullet Graph | SGPLOT HIGHLOW with separate statements for each color/thickness.
 Calendar | No built-in functionality. Perhaps annotate?
-Candlestick Chart | Use SGPLOT's HIGHLOW statement multiple times.
-Chord Diagram | Use SGPLOT's SERIES statement with separate statements for outer circle and links.
-Choropleth Map | Use SGPLOT's POLYGON statement.
-Circle Packing | Use SGPLOT'S BUBBLE statement with data manipulation to size and position the circles.
-Connection Map | Use SGPLOT's POLYGON (map) and SERIES (connections) statements.
-Density Plot | Use SGPLOT's DENSITY statement. 
-Donut Chart | Use GTL's PIECHART statement with a filled circle annotated over the top of it. 
-Dot Map | Use SGPLOT's POLYGON (map) and SCATTER (dots) statements.
-Dot Matrix Chart | Use SGPLOT's SCATTER statement with data manipulation to determine the position/coloring.
-Error Bars | Use SGPLOT's SCATTER statement with YERRORLOWER/YERRORLOWER.
+Candlestick Chart | SGPLOT HIGHLOW statement (multiple).
+Chord Diagram | SGPLOT SERIES with separate statements for outer circle and links.
+Choropleth Map | SGPLOT POLYGON.
+Circle Packing | SGPLOT BUBBLE with data manipulation to size and position the circles.
+Connection Map | SGPLOT POLYGON (map) and SERIES (connections).
+Density Plot | SGPLOT DENSITY. 
+Donut Chart | GTL PIECHART with a filled circle annotation over the top of it. 
+Dot Map | SGPLOT POLYGON (map) and SCATTER (dots).
+Dot Matrix Chart | SGPLOT SCATTER with data manipulation to determine the position/coloring.
+Error Bars | SGPLOT SCATTER with options YERRORLOWER=/YERRORLOWER=.
 Flow Chart | No built-in functionality. Brett's macro and Sanjay's blog post are the two approaches I'm aware of.
-Flow Map | Use SGPLOT's POLYGON (map) and VECTOR (flows) statements. 
+Flow Map | SGPLOT POLYGON (map) and VECTOR (flows). 
 Gantt Chart | 
-Heatmap | Use SGPLOT's HEATMAP statement.
-Histogram | Use SGPLOT's HISTOGRAM statement.
+Heatmap | SGPLOT HEATMAP.
+Histogram | SGPLOT HISTOGRAM.
 Illustration Diagram | 
 Kagi Chart | 
-Line Graph | Use SGPLOT's SERIES statement.
+Line Graph | SGPLOT SERIES.
 Marimekko Chart | 
-Multi-set Bar Chart | Use SGPLOT's VBAR statement with GROUP= option.
+Multi-set Bar Chart | SGPLOT VBAR with option GROUP=.
 Network Diagram | 
 Nightingale Rose Chart | 
 Non-ribbon Chord Diagram | 
@@ -46,7 +46,7 @@ Open-high-low-close Chart |
 Parallel Coordinates Plot | 
 Parallel Sets | 
 Pictogram Chart | 
-Pie Chart | Use GTL's PIECHART statement.
+Pie Chart | GTL PIECHART.
 Point and Figure Chart | 
 Population Pyramid | 
 Proportional Area Chart | 
@@ -54,11 +54,11 @@ Radar Chart |
 Radial Bar Chart | 
 Radial Column Chart | 
 Sankey Diagram | 
-Scatterplot | Use SGPLOT's SCATTER statement.
+Scatterplot | SGPLOT SCATTER.
 Span Chart | 
 Spiral Plot | 
 Stacked Area Graph | 
-Stacked Bar Graph | Use SGPLOT's VBAR statement with GROUP= option.
+Stacked Bar Graph | SGPLOT VBAR with option GROUP=.
 Stem and Leaf Plot | 
 Stream Graph | 
 Sunburst Diagram | 
