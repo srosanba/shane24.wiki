@@ -10,36 +10,36 @@ JW says: Maybe start with a list of the items on that catalogue web page and doc
 
 Chart Type | SAS Approach
 --- | --- 
-Arc Diagram | No built-in functionality. Could finesse with data manipulation, SGPLOT SCATTER and SERIES.
+Arc Diagram | No built-in functionality.<br>Could finesse with data manipulation, SGPLOT SCATTER and SERIES.
 Area Graph | SGPLOT SERIES (line) and BAND (fill).
-Bar Chart | SGPLOT VBAR or HBAR.
-Box and Whisker Plot | SGPLOT VBOX or HBOX.
-Brainstorm | No built-in functionality. Perhaps annotate?
-Bubble Chart | SGPLOT BUBBLE.
-Bubble Map | SGPLOT POLYGON (map) and BUBBLE (bubbles).
+Bar Chart | SGPLOT VBAR or HBAR.<br>Also available in Visual Analytics.
+Box and Whisker Plot | SGPLOT VBOX or HBOX.<br>Also available in Visual Analytics.
+Brainstorm | No built-in functionality.<br>Perhaps annotate?
+Bubble Chart | SGPLOT BUBBLE.<br>Also available in Visual Analytics.
+Bubble Map | SGPLOT POLYGON (map) and BUBBLE (bubbles).<br>Also available in Visual Analytics.
 Bullet Graph | SGPLOT HIGHLOW with separate statements for each color/thickness.
-Calendar | No built-in functionality. Perhaps annotate?
+Calendar | No built-in functionality.<br>Perhaps annotate?
 Candlestick Chart | SGPLOT HIGHLOW statement (multiple).
 Chord Diagram | SGPLOT SERIES with separate statements for outer circle and links.
-Choropleth Map | SGPLOT POLYGON.
+Choropleth Map | SGPLOT POLYGON.<br>Also available in Visual Analytics.
 Circle Packing | SGPLOT BUBBLE with data manipulation to size and position the circles.
 Connection Map | SGPLOT POLYGON (map) and SERIES (connections).
 Density Plot | SGPLOT DENSITY. 
 Donut Chart | GTL PIECHART with a filled circle annotation over the top of it. 
-Dot Map | SGPLOT POLYGON (map) and SCATTER (dots).
+Dot Map | SGPLOT POLYGON (map) and SCATTER (dots).<br>Also available in Visual Analytics.
 Dot Matrix Chart | SGPLOT SCATTER with data manipulation to determine the position/coloring.
 Error Bars | SGPLOT SCATTER with options YERRORLOWER=/YERRORLOWER=.
-Flow Chart | No built-in functionality. Brett's macro and Sanjay's blog post are the two approaches I'm aware of.
+Flow Chart | No built-in functionality.<br>Brett's macro and Sanjay's blog post are the two approaches I'm aware of.
 Flow Map | SGPLOT POLYGON (map) and VECTOR (flows). 
 Gantt Chart | 
-Heatmap | SGPLOT HEATMAP.
-Histogram | SGPLOT HISTOGRAM.
+Heatmap | SGPLOT HEATMAP.<br>Also available in Visual Analytics.
+Histogram | SGPLOT HISTOGRAM.<br>Also available in Visual Analytics.
 Illustration Diagram | 
 Kagi Chart | 
-Line Graph | SGPLOT SERIES.
+Line Graph | SGPLOT SERIES.<br>Also available in Visual Analytics.
 Marimekko Chart | 
 Multi-set Bar Chart | SGPLOT VBAR with option GROUP=.
-Network Diagram | 
+Network Diagram | Visual Analytics.
 Nightingale Rose Chart | 
 Non-ribbon Chord Diagram | 
 Open-high-low-close Chart | 
@@ -53,8 +53,8 @@ Proportional Area Chart |
 Radar Chart | 
 Radial Bar Chart | 
 Radial Column Chart | 
-Sankey Diagram | 
-Scatterplot | SGPLOT SCATTER.
+Sankey Diagram | Visual Analytics.
+Scatterplot | SGPLOT SCATTER.<br>Also available in Visual Analytics.
 Span Chart | 
 Spiral Plot | 
 Stacked Area Graph | 
@@ -66,7 +66,7 @@ Tally Chart |
 Timeline | 
 Timetable | 
 Tree Diagram | 
-Treemap | 
+Treemap | Visual Analytics.
 Venn Diagram | 
 Violin Plot | 
-Word Cloud | 
+Word Cloud | Visual Analytics.
