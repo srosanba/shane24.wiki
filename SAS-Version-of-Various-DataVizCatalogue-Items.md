@@ -31,25 +31,25 @@ Dot Matrix Chart | SGPLOT SCATTER with data manipulation to determine the positi
 Error Bars | SGPLOT SCATTER with options YERRORLOWER=/YERRORLOWER=.
 Flow Chart | No built-in functionality.<br>Brett's macro and Sanjay's blog post are the two approaches I'm aware of.
 Flow Map | SGPLOT POLYGON (map) and VECTOR (flows). 
-Gantt Chart | 
+Gantt Chart | No built-in functionality.<br>Seems unlikely to be worth attempting in SAS.
 Heatmap | SGPLOT HEATMAP.<br>Also available in Visual Analytics.
 Histogram | SGPLOT HISTOGRAM.<br>Also available in Visual Analytics.
-Illustration Diagram | 
-Kagi Chart | 
+Illustration Diagram | Annotate.
+Kagi Chart | SGPLOT SERIES with data manipulation.
 Line Graph | SGPLOT SERIES.<br>Also available in Visual Analytics.
-Marimekko Chart | 
+Marimekko Chart | SGPLOT BAND with data manipulation.
 Multi-set Bar Chart | SGPLOT VBAR with option GROUP=.
 Network Diagram | Visual Analytics.
-Nightingale Rose Chart | 
-Non-ribbon Chord Diagram | 
-Open-high-low-close Chart | 
-Parallel Coordinates Plot | 
-Parallel Sets | 
-Pictogram Chart | 
+Nightingale Rose Chart | No built-in functionality.
+Non-ribbon Chord Diagram | SGPLOT SCATTER and SERIES with data manipulation.
+Open-high-low-close Chart | SGPLOT HIGHLOW.
+Parallel Coordinates Plot | No built-in functionality.<br>An SGF 2012 paper shows a solution using GTL SERIES, VECTOR, REFLINE, and SCATTER with data manipulation.
+Parallel Sets | No built-in functionality.<br>Loosely related to SankeyBarChart.
+Pictogram Chart | No built-in functionality.<br>SGPLOT SCATTER with SYMBOLIMAGE.
 Pie Chart | GTL PIECHART.
-Point and Figure Chart | 
-Population Pyramid | 
-Proportional Area Chart | 
+Point and Figure Chart | No built-in functionality.<br>SGPLOT SCATTER with SYMBOLIMAGE.
+Population Pyramid | GTL LATTICE HISTOGRAM. 
+Proportional Area Chart | No built-in functionality.<br>Hated it!
 Radar Chart | 
 Radial Bar Chart | 
 Radial Column Chart | 
