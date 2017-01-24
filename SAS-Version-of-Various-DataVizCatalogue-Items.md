@@ -75,4 +75,4 @@ One possibility for this project: create a sas-datavizcatalogue repo and create 
 
 Maybe turn it into a requests-driven project? E.g., we pick the low-hanging fruit, and we put stub pages out there for the more exotic ones, soliciting "issues" from the public. 
 
-Or, maybe we just go with JW's original idea. Which is to pick one or two interesting things from the catalogue and create SAS macros (or papers). 
+Or, maybe we just go with JW's original idea. Which is to pick one or two interesting things from the catalogue and create SAS macros (or papers). E.g., Parallel Coordinates Plot.
