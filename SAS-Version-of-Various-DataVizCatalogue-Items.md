@@ -70,3 +70,5 @@ Treemap | Visual Analytics.
 Venn Diagram | 
 Violin Plot | 
 Word Cloud | Visual Analytics.
+
+One possibility for this project: create a sas-datavizcatalogue repo and create extremely brief/terse SAS examples of each of these plots. There's even the option to purchase the data viz catalogue icons ($60) if we want to really go crazy. Not sure if the repo or the icons is a good idea. Just throwing things out there. Some pages might not even have fully formed examples, but would instead link out to external pages (e.g., See SGF 20xx paper by Author X for an example of how to produce this type of chart). Could be a ton of work though.
