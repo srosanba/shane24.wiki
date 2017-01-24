@@ -13,6 +13,8 @@ Would need to discuss with Kaitie first to see if she wants/needs the help.
 
 ## Details from Kaitie:
 
+The [original paper](http://support.sas.com/resources/papers/proceedings12/345-2012.pdf) is from SGF 2012.
+
 There are three macros: table, tablemrg, and stable. 
 
 macro | description
