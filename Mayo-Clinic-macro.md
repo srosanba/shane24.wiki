@@ -21,7 +21,7 @@ table | produces demographics tables with tests of differences across groups.
 tablemrg | combines results from multiple calls to table.
 stable | produce survival tables with median and cox statistics.
 
-Wish List of Updates
+Kaitie's Wish List of Updates
 
 1. Logistic Regression (STABLE Macro)  
   a. No logistic regression analyses are currently available with the macro.  Would be great to add this and format the output appropriately.  
