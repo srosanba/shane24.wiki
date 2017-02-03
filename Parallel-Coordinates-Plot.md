@@ -14,7 +14,7 @@
 
 ## Primary Differentiation
 
-* Percentiles vs. Actual values
+* [Percentiles](https://en.wikipedia.org/wiki/Parallel_coordinates#/media/File:ParCorFisherIris.png) vs. [Actual values](https://camo.githubusercontent.com/ae6957f5ee19b9ed8940738a0b24325928248a41/687474703a2f2f696d6775722e636f6d2f6e775250562e706e67)
 * For actual values: Min/max only vs. Tick values
 * Bonus features  
   * Overlay mean/median  
