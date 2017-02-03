@@ -12,6 +12,15 @@
 
 [Berkeley](http://bdtnp.lbl.gov/Fly-Net/content/bid/pcx/ParallelCoordinates/ParallelCoordinates.html): lots of interesting content, including 3d stuff, but most interesting is the box plots by group.
 
+## Primary Differentiation
+
+* Percentiles vs. Actual values
+* For actual values: Min/max only vs. Tick values
+* Bonus features  
+  * Overlay mean/median  
+  * Overlay boxplot  
+  * Overlay histogram
+
 ## SAS Strategies
 
 Can be done in [SAS VA](http://support.sas.com/documentation/cdl/en/vaug/68027/HTML/default/viewer.htm#n1ly3f4f5473zfn12vnbihjw2n4s.htm), but only as a consequence of a clustering process, so VA is not really usable as a general parallel coordinates plotting tool. 
