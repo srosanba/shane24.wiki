@@ -14,7 +14,7 @@
 
 ## Primary Differentiation
 
-* [Percentiles](https://en.wikipedia.org/wiki/Parallel_coordinates#/media/File:ParCorFisherIris.png) vs. [Actual values](https://camo.githubusercontent.com/ae6957f5ee19b9ed8940738a0b24325928248a41/687474703a2f2f696d6775722e636f6d2f6e775250562e706e67)
+* [Percentiles](https://camo.githubusercontent.com/ae6957f5ee19b9ed8940738a0b24325928248a41/687474703a2f2f696d6775722e636f6d2f6e775250562e706e67) vs. [Actual values](https://en.wikipedia.org/wiki/Parallel_coordinates#/media/File:ParCorFisherIris.png)
 * For actual values: [Min/max only](http://ncva.itn.liu.se/education-geovisual-analytics/parallel-coordinates-and-radar-chart/1.529856/WorldPCPlotNiger-Sweden-GermanyWeb.png) vs. [Tick values](http://www.datavizcatalogue.com/methods/images/top_images/SVG/parallel_coordinates.svg)
 * Bonus features  
   * Overlay [mean/median](http://www.datavizcatalogue.com/methods/images/anatomy/SVG/parallel_coordinates.svg)  
