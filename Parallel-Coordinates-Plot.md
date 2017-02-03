@@ -30,3 +30,6 @@ The best ODS-based approach is from [Prashant Hebbar](https://support.sas.com/re
 Thinking of writing a macro. Naive thought is to use %AxisOrder on each variable to select nice tick values, use PROC STANDARDIZE to put everything in a [0,1] setting, draw the lines with a (possibly grouped) SERIES, then annotate the axes in place. The axis labels are likely to be the hardest part (how to specify them, what controls to offer, collision-avoidance, etc.). 
 
 Alternatively, or perhaps as an option within the macro, maybe forego the %AxisOrder and simply plot everything on a min/max (or percentile) basis. 
+
+## First Pass at Something in SAS
+![fisher iris](https://github.com/srosanba/shane24/blob/master/img/iris.png)
