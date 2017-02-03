@@ -15,11 +15,11 @@
 ## Primary Differentiation
 
 * [Percentiles](https://en.wikipedia.org/wiki/Parallel_coordinates#/media/File:ParCorFisherIris.png) vs. [Actual values](https://camo.githubusercontent.com/ae6957f5ee19b9ed8940738a0b24325928248a41/687474703a2f2f696d6775722e636f6d2f6e775250562e706e67)
-* For actual values: Min/max only vs. Tick values
+* For actual values: [Min/max only](http://ncva.itn.liu.se/education-geovisual-analytics/parallel-coordinates-and-radar-chart/1.529856/WorldPCPlotNiger-Sweden-GermanyWeb.png) vs. [Tick values](http://www.datavizcatalogue.com/methods/images/top_images/SVG/parallel_coordinates.svg)
 * Bonus features  
-  * Overlay mean/median  
-  * Overlay boxplot  
-  * Overlay histogram
+  * Overlay [mean/median](http://www.datavizcatalogue.com/methods/images/anatomy/SVG/parallel_coordinates.svg)  
+  * Overlay [boxplot](https://camo.githubusercontent.com/e90e51c46fa4d301ee28203129c172fa4496f9ad/687474703a2f2f696d6775722e636f6d2f33635645392e706e67)  
+  * Overlay [histogram](http://ncva.itn.liu.se/education-geovisual-analytics/parallel-coordinates-and-radar-chart/1.529856/WorldPCPlotNiger-Sweden-GermanyWeb.png)
 
 ## SAS Strategies
 
