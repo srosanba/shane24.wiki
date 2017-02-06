@@ -33,3 +33,14 @@ Alternatively, or perhaps as an option within the macro, maybe forego the %AxisO
 
 ## First Pass at Something in SAS
 ![fisher iris](https://github.com/srosanba/shane24/blob/master/img/iris.png)
+
+Enhancements list:
+
+1. Min/Max tick marks only.
+1. Outer axes only, but consolidated across measures (i.e., no standardization).
+1. Add minimum and maximum values for each measure below and above plots.
+1. Add full axes for each measure.
+1. Overlay statistics (mean/median) for each by group. 
+1. Overlay boxplots for non-grouped data.
+1. Overlay histograms for non-grouped data.
+1. Overlay boxplots for grouped data.
