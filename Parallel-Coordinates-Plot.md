@@ -47,6 +47,10 @@ Enhancements list:
 
 ## Different styles of y-axis
 
+`axistype=percentiles`
+
+![percentiles](https://github.com/srosanba/shane24/blob/master/img/iris_noby_percentiles.png)
+
 `axistype=minmaxtext`
 
 ![minmaxtext](https://github.com/srosanba/shane24/blob/master/img/iris_noby_minmaxtext.png)
