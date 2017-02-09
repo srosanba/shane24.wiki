@@ -39,8 +39,23 @@ Enhancements list:
 1. ~~Min/Max tick marks only.~~
 1. Outer axes only, but consolidated across measures (i.e., no standardization).
 1. ~~Add minimum and maximum values for each measure below and above plots.~~
-1. Add full axes for each measure.
+1. ~~Add full axes for each measure.~~
 1. Overlay statistics (mean/median) for each by group. 
 1. Overlay boxplots for non-grouped data.
 1. Overlay histograms for non-grouped data.
 1. Overlay boxplots for grouped data.
+
+## Different styles of y-axis
+
+`axistype=minmaxtext`
+
+![minmaxtext](https://github.com/srosanba/shane24/blob/master/img/iris_noby_minmaxtext.png)
+
+`axistype=minmaxvalues`
+
+![minmaxvalues](https://github.com/srosanba/shane24/blob/master/img/iris_noby_minmaxvalues.png)
+
+`axistype=datavalues`
+
+![datavalues](https://github.com/srosanba/shane24/blob/master/img/iris_noby_datavalues.png)
+
