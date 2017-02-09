@@ -34,7 +34,7 @@ Alternatively, or perhaps as an option within the macro, maybe forego the %AxisO
 ## First Pass at Something in SAS
 ![fisher iris](https://github.com/srosanba/shane24/blob/master/img/iris.png)
 
-Enhancements list:
+## Enhancements list
 
 1. ~~Min/Max tick marks only.~~
 1. Outer axes only, but consolidated across measures (i.e., no standardization).
