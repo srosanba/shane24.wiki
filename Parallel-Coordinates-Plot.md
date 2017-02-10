@@ -71,3 +71,7 @@ Alternatively, or perhaps as an option within the macro, maybe forego the %AxisO
 
 ![orange](https://github.com/srosanba/shane24/blob/master/img/cars_noby_ppmmv.png)
 
+`other=backlight`
+
+![backlight](https://github.com/srosanba/shane24/blob/master/img/cars_noby_backlight.png)
+
