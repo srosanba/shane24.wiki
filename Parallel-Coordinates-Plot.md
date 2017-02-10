@@ -67,3 +67,7 @@ Alternatively, or perhaps as an option within the macro, maybe forego the %AxisO
 
 ![mmv](https://github.com/srosanba/shane24/blob/master/img/iris_noby_ppmmv.png)
 
+`linecolor=orange`
+
+![orange](https://github.com/srosanba/shane24/blob/master/img/cars_noby_ppmmv.png)
+
