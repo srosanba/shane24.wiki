@@ -63,3 +63,7 @@ Alternatively, or perhaps as an option within the macro, maybe forego the %AxisO
 
 ![datavalues](https://github.com/srosanba/shane24/blob/master/img/iris_noby_datavalues.png)
 
+`other=mmv`
+
+![mmv](https://github.com/srosanba/shane24/blob/master/img/iris_noby_ppmmv.png)
+
