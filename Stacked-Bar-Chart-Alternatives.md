@@ -31,3 +31,7 @@ Paneled Bar Chart (by Row)
 Paneled Bar Chart (by Column)
 
 ![stacked](https://github.com/srosanba/shane24/blob/master/img/PanelColFinal.png)
+
+## Jeremy Advises...
+
+Turn this into a blog post and wrap it up.
