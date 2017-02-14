@@ -56,3 +56,7 @@ Kaitie's Wish List of Updates
 1. Put nbys in macro variables  
   a. Currently NBY is a variable in the output dataset. Would be GREAT if the BY variable names and numbers were put into macro variables to be later called by RhoTables.  
   **Thought**: should be straightforward.
+
+## Current Status
+
+Emailed Kaitie with status updated after items 4-8 implemented (5-8 completely, 4 partially). Plan to let this mellow for a bit while I work on other graphics stuff. Hopefully Kaitie and friends can work on some of the remaining tasks as part of a Rho24.
