@@ -10,8 +10,8 @@ JW says: Maybe start with a list of the items on that catalogue web page and doc
 
 Icon | Chart Type | SAS Approach
 --- | --- | --- 
-![arc diagram](http://www.datavizcatalogue.com/images/buttons/SVG/on/arc_diagram.svg) | Arc Diagram | No built-in functionality.<br>Could finesse with data manipulation, SGPLOT SCATTER and SERIES.
-![area graph](http://www.datavizcatalogue.com/images/buttons/SVG/on/area_graph.svg) | Area Graph | SGPLOT SERIES (line) and BAND (fill).
+[![arc diagram](http://www.datavizcatalogue.com/images/buttons/SVG/on/arc_diagram.svg)](http://www.datavizcatalogue.com/methods/arc_diagram.html) | Arc Diagram | No built-in functionality.<br>Could finesse with data manipulation, SGPLOT SCATTER and SERIES.
+[![area graph](http://www.datavizcatalogue.com/images/buttons/SVG/on/area_graph.svg)](http://www.datavizcatalogue.com/methods/area_graph.html) | Area Graph | SGPLOT SERIES (line) and BAND (fill).
 x | Bar Chart | SGPLOT VBAR or HBAR.<br>Also available in Visual Analytics.
 x | Box and Whisker Plot | SGPLOT VBOX or HBOX.<br>Also available in Visual Analytics.
 x | Brainstorm | No built-in functionality.<br>Perhaps annotate?
