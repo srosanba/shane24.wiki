@@ -8,7 +8,7 @@ JW says: Maybe start with a list of the items on that catalogue web page and doc
 
 ## How to Create Data Viz Catalogue Chart Types in SAS
 
-Icon | Chart Type | SAS Approach
+Data Viz Cat | Chart Type | SAS Approach
 --- | --- | --- 
 [![arc diagram](http://www.datavizcatalogue.com/images/buttons/SVG/on/arc_diagram.svg)](http://www.datavizcatalogue.com/methods/arc_diagram.html) | Arc Diagram | No built-in functionality.<br>Could finesse with data manipulation, SGPLOT SCATTER and SERIES.
 [![area graph](http://www.datavizcatalogue.com/images/buttons/SVG/on/area_graph.svg)](http://www.datavizcatalogue.com/methods/area_graph.html) | Area Graph | SGPLOT SERIES (line) and BAND (fill).
