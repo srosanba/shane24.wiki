@@ -75,3 +75,17 @@ Alternatively, or perhaps as an option within the macro, maybe forego the %AxisO
 
 ![backlight](https://github.com/srosanba/shane24/blob/master/img/cars_noby_backlight.png)
 
+## Design Decisions
+
+- Two best looks seem to be:  
+  - Standardize data and show percentiles on yaxis/y2axis.  
+  - Use %axisorder to pick tick ranges and use backlighting to show tick values.
+- Best implementation is likely with axistype=percentiles|datavalues.
+- Toying with the idea of having a data-prep step and then a plotting step.  
+  - There are too many options to deal with in the plotting to reasonably incorporate all of them into macro parameters. Might make more sense to generate basic plotting code in the spirit of TMPLOUT and let the user deal with customization on the back end.
+- Structure of macro would be to deal with each var separately.  
+  - Run %axisorder based on original values.  
+  - Normalize to either percentiles or datavalues standards.  
+  - Stack back together again.
+  - Deal with legend bits (special records and format).  
+  - Plotting code for by and non-by versions (separate vs. branching).
