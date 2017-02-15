@@ -43,7 +43,7 @@ x | Network Diagram | Visual Analytics.
 x | Nightingale Rose Chart | SGPLOT POLYGON (wedges) and VECTOR (axes) with data manipulation. 
 x | Non-ribbon Chord Diagram | SGPLOT SCATTER and SERIES with data manipulation.
 x | Open-high-low-close Chart | SGPLOT HIGHLOW.
-x | **Parallel Coordinates Plot** | No built-in functionality.<br>An SGF 2012 paper shows a solution using GTL SERIES, x | | VECTOR, REFLINE, and SCATTER with data manipulation.
+x | **Parallel Coordinates Plot** | No built-in functionality.<br>An SGF 2012 paper shows a solution using GTL SERIES, VECTOR, REFLINE, and SCATTER with data manipulation.
 x | **Parallel Sets** | No built-in functionality.<br>Loosely related to SankeyBarChart.
 x | Pictogram Chart | No built-in functionality.<br>SGPLOT SCATTER with SYMBOLIMAGE.
 x | Pie Chart | GTL PIECHART.
