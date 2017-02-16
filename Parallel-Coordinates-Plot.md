@@ -1,3 +1,9 @@
+## Repo
+
+The content below represents the initial shane24 treatment of this topic. This work lead to an independent repository that lives [here](https://github.com/srosanba/sas-parallel-coordinates-plot).
+
+If you want to know how that repository came to be, read on...
+
 ## Examples
 
 [Wikipedia](https://en.wikipedia.org/wiki/Parallel_coordinates): with ticks and bounding on axes, color by group.
