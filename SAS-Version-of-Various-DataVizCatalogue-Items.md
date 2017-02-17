@@ -64,7 +64,7 @@ Data Viz Cat | Chart Type | SAS Approach
 [![sunburst diagram](http://www.datavizcatalogue.com/images/buttons/SVG/on/sunburst_diagram.svg)](http://www.datavizcatalogue.com/methods/sunburst_diagram.html) | Sunburst Diagram | No built-in functionality.
 [![tally chart](http://www.datavizcatalogue.com/images/buttons/SVG/on/tally_chart.svg)](http://www.datavizcatalogue.com/methods/tally_chart.html) | Tally Chart | No built-in functionality.
 [![timeline](http://www.datavizcatalogue.com/images/buttons/SVG/on/timeline.svg)](http://www.datavizcatalogue.com/methods/timeline.html) | Timeline | No built-in functionality.<br>Perhaps ODS LAYOUT GRIDDED with PROC ODSTEXT.
-[![time table](http://www.datavizcatalogue.com/images/buttons/SVG/on/time_table.svg)](http://www.datavizcatalogue.com/methods/time_table.html) | Timetable | No built-in functionality.<br>Perhaps PROC REPORT.
+[![time table](http://www.datavizcatalogue.com/images/buttons/SVG/on/time_table.svg)](http://www.datavizcatalogue.com/methods/timetable.html) | Timetable | No built-in functionality.<br>Perhaps PROC REPORT.
 [![tree diagram](http://www.datavizcatalogue.com/images/buttons/SVG/on/tree_diagram.svg)](http://www.datavizcatalogue.com/methods/tree_diagram.html) | Tree Diagram | No built-in functionality.
 [![treemap](http://www.datavizcatalogue.com/images/buttons/SVG/on/treemap.svg)](http://www.datavizcatalogue.com/methods/treemap.html) | Treemap | Visual Analytics.
 [![venn diagram](http://www.datavizcatalogue.com/images/buttons/SVG/on/venn_diagram.svg)](http://www.datavizcatalogue.com/methods/venn_diagram.html) | Venn Diagram | No built-in functionality.
