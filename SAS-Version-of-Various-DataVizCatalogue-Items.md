@@ -69,7 +69,7 @@ Data Viz Cat | Chart Type | SAS Approach
 [![treemap](http://www.datavizcatalogue.com/images/buttons/SVG/on/treemap.svg)](http://www.datavizcatalogue.com/methods/treemap.html) | Treemap | Visual Analytics.
 [![venn diagram](http://www.datavizcatalogue.com/images/buttons/SVG/on/venn_diagram.svg)](http://www.datavizcatalogue.com/methods/venn_diagram.html) | Venn Diagram | No built-in functionality.
 [![violin plot](http://www.datavizcatalogue.com/images/buttons/SVG/on/violin_plot.svg)](http://www.datavizcatalogue.com/methods/violin_plot.html) | Violin Plot | SGPLOT BAND (violins) and VBOX (box plot) with data manipulation.
-[![word cloud](http://www.datavizcatalogue.com/images/buttons/SVG/on/word_cloud.svg)](http://www.datavizcatalogue.com/methods/word_cloud.html) | Word Cloud | Visual Analytics.
+[![word cloud](http://www.datavizcatalogue.com/images/buttons/SVG/on/word_cloud.svg)](http://www.datavizcatalogue.com/methods/wordcloud.html) | Word Cloud | Visual Analytics.
 
 One possibility for this project: create a sas-datavizcatalogue repo and create extremely brief/terse SAS examples of each of these plots. There's even the option to purchase the data viz catalogue icons ($60) if we want to really go crazy. Not sure if the repo or the icons is a good idea. Just throwing things out there. Some pages might not even have fully formed examples, but would instead link out to external pages (e.g., See SGF 20xx paper by Author X for an example of how to produce this type of chart). Would be a ton of work though. 
 
