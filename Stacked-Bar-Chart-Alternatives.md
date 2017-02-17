@@ -35,3 +35,5 @@ Paneled Bar Chart (by Column)
 ## Jeremy Advises...
 
 Turn this into a blog post and wrap it up.
+
+Draft blog post saved to the Rho network here -- I:\SHARE\DEPARTMENTS\Graphics\OneNote\Graphics OneNote
