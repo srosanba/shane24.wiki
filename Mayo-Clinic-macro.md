@@ -59,4 +59,4 @@ Kaitie's Wish List of Updates
 
 ## Current Status
 
-Emailed Kaitie with status updated after items 4-8 implemented (5-8 completely, 4 partially). Plan to let this mellow for a bit while I work on other graphics stuff. Hopefully Kaitie and friends can work on some of the remaining tasks as part of a Rho24.
+Placed macros in a repo on srosanba: [mayotablemacro](https://github.com/srosanba/mayotablemacro). Emailed Kaitie with status updated after items 4-8 implemented (5-8 completely, 4 partially). Plan to let this mellow for a bit while I work on other graphics stuff. Hopefully Kaitie and friends can work on some of the remaining tasks as part of a Rho24.
