@@ -12,7 +12,7 @@ Data Viz Cat | Chart Type | SAS Approach
 --- | --- | --- 
 [![arc diagram](http://www.datavizcatalogue.com/images/buttons/SVG/on/arc_diagram.svg)](http://www.datavizcatalogue.com/methods/arc_diagram.html) | Arc Diagram | No built-in functionality.<br>Could finesse with data manipulation, SGPLOT SCATTER and SERIES.
 [![area graph](http://www.datavizcatalogue.com/images/buttons/SVG/on/area_graph.svg)](http://www.datavizcatalogue.com/methods/area_graph.html) | Area Graph | SGPLOT SERIES (line) and BAND (fill).
-[![bar graph](http://www.datavizcatalogue.com/images/buttons/SVG/on/bar_graph.svg)](http://www.datavizcatalogue.com/methods/bar_graph.html) | Bar Graph | SGPLOT VBAR or HBAR.<br>Also available in Visual Analytics.
+[![bar chart](http://www.datavizcatalogue.com/images/buttons/SVG/on/bar_graph.svg)](http://www.datavizcatalogue.com/methods/bar_chart.html) | Bar Graph | SGPLOT VBAR or HBAR.<br>Also available in Visual Analytics.
 [![box plot](http://www.datavizcatalogue.com/images/buttons/SVG/on/box_plot.svg)](http://www.datavizcatalogue.com/methods/box_plot.html) | Box and Whisker Plot | SGPLOT VBOX or HBOX.<br>Also available in Visual Analytics.
 [![brainstorm](http://www.datavizcatalogue.com/images/buttons/SVG/on/brainstorm.svg)](http://www.datavizcatalogue.com/methods/brainstorm.html) | Brainstorm | No built-in functionality.<br>Perhaps annotate?
 [![bubble chart](http://www.datavizcatalogue.com/images/buttons/SVG/on/bubble_chart.svg)](http://www.datavizcatalogue.com/methods/bubble_chart.html) | Bubble Chart | SGPLOT BUBBLE.<br>Also available in Visual Analytics.
