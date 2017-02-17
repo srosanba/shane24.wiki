@@ -32,7 +32,7 @@ Data Viz Cat | Chart Type | SAS Approach
 [![flow chart](http://www.datavizcatalogue.com/images/buttons/SVG/on/flow_chart.svg)](http://www.datavizcatalogue.com/methods/flow_chart.html) | Flow Chart | No built-in functionality.<br>Brett's macro and Sanjay's blog post are the two approaches I'm aware of.
 [![flow map](http://www.datavizcatalogue.com/images/buttons/SVG/on/flow_map.svg)](http://www.datavizcatalogue.com/methods/flow_map.html) | Flow Map | SGPLOT POLYGON (map) and VECTOR (flows). 
 [![gantt chart](http://www.datavizcatalogue.com/images/buttons/SVG/on/gantt_chart.svg)](http://www.datavizcatalogue.com/methods/gantt_chart.html) | Gantt Chart | No built-in functionality.<br>Seems unlikely to be worth attempting in SAS.
-[![heat map](http://www.datavizcatalogue.com/images/buttons/SVG/on/heat_map.svg)](http://www.datavizcatalogue.com/methods/heat_map.html) | Heatmap | SGPLOT HEATMAP.<br>Also available in Visual Analytics.
+[![heat map](http://www.datavizcatalogue.com/images/buttons/SVG/on/heat_map.svg)](http://www.datavizcatalogue.com/methods/heatmap.html) | Heatmap | SGPLOT HEATMAP.<br>Also available in Visual Analytics.
 [![histogram](http://www.datavizcatalogue.com/images/buttons/SVG/on/histogram.svg)](http://www.datavizcatalogue.com/methods/histogram.html) | Histogram | SGPLOT HISTOGRAM.<br>Also available in Visual Analytics.
 [![illustration diagram](http://www.datavizcatalogue.com/images/buttons/SVG/on/illustration_diagram.svg)](http://www.datavizcatalogue.com/methods/illustration_diagram.html) | Illustration Diagram | Annotate.
 [![kagi chart](http://www.datavizcatalogue.com/images/buttons/SVG/on/kagi_chart.svg)](http://www.datavizcatalogue.com/methods/kagi_chart.html) | Kagi Chart | SGPLOT SERIES with data manipulation.
