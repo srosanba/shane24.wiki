@@ -16,3 +16,7 @@ Looks like the plotting code is the easy part (BAND statement with GROUP= option
   * I.e., how to feather them in and out of existence.
 * How to label groups.
   * Especially when there are a large number of groups and/or small slivers.
+
+## Tentative Conclusion
+
+This is mostly data viz eye candy. An interactive version makes some sense. A static SAS version is probably not all that useful, at least not without an accompanying paneled supplement with fixed baselines.
