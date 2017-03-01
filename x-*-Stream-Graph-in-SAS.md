@@ -19,4 +19,4 @@ Looks like the plotting code is the easy part (BAND statement with GROUP= option
 
 ## Tentative Conclusion
 
-This is mostly data viz eye candy. An interactive version makes some sense. A static SAS version is probably not all that useful, at least not without an accompanying paneled supplement with fixed baselines. A couple of links were saved to SharePoint ([here](http://www.visualisingdata.com/2010/08/making-sense-of-streamgraphs/) and [here](http://www.nytimes.com/interactive/2009/07/31/business/20080801-metrics-graphic.html?_r=0)).
+This is mostly data viz eye candy. An interactive version makes some sense. A static SAS version is probably not all that useful, at least not without an accompanying paneled supplement with fixed baselines. A couple of links of interest are [here](http://www.visualisingdata.com/2010/08/making-sense-of-streamgraphs/) and [here](http://www.nytimes.com/interactive/2009/07/31/business/20080801-metrics-graphic.html?_r=0).
