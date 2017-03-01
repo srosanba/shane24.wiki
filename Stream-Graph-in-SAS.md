@@ -14,3 +14,5 @@ Looks like the plotting code is the easy part (BAND statement with GROUP= option
   * Is it alpha, rank-based, random, other?
 * Groups disappearing and reappearing.  
   * I.e., how to feather them in and out of existence.
+* How to label groups.
+  * Especially when there are a large number of groups and/or small slivers.
