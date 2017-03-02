@@ -20,6 +20,7 @@ Initial investigation would be to see how long it takes to write the world's sim
 
 ## Overview
 
-Home page for [StatRep](http://support.sas.com/rnd/app/papers/statrep.html) on SAS Support site.
+Home page for [StatRep](http://support.sas.com/rnd/app/papers/statrep.html).
 
-Link to [Arnold/Kuhfeld paper](http://support.sas.com/resources/papers/proceedings12/324-2012.pdf) on SAS Support site.
+StatRep [manual](http://support.sas.com/rnd/app/papers/statrep/statrepmanual.pdf).
+Link to [Arnold/Kuhfeld paper](http://support.sas.com/resources/papers/proceedings12/324-2012.pdf).
