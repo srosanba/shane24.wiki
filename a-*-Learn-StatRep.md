@@ -17,3 +17,8 @@ Applications would include:
 1. Writing articles for publication.
 
 Initial investigation would be to see how long it takes to write the world's simplest paper from scratch. Eventual goal is to determine how complicated it would be to teach others at Rho how to use the package. For instance, if it was just for creating SUG papers, could a template be provided from which papers could easily be written?
+
+## Overview
+
+Home page for [StatRep](http://support.sas.com/rnd/app/papers/statrep.html) on SAS Support site.
+Link to [Arnold/Kuhfeld paper](http://support.sas.com/resources/papers/proceedings12/324-2012.pdf) on SAS Support site.
