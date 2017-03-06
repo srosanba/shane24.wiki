@@ -32,4 +32,8 @@ Michelle Krummel's *excellent* tutorials on [youtube](https://www.youtube.com/us
 
 ## Progress
 
-In one shane24/graphcis24 session I was able to install the necessary software, learn enough LaTeX to be dangerous, and draft the first 1.25 pages of a SESUG paper. 
+In one shane24/graphcis24 session I was able to install the necessary software, learn enough LaTeX to be dangerous, and draft the first 1.75 pages of a SESUG paper. Here are links to the [PDF](https://github.com/srosanba/shane24/blob/master/src/pcp.pdf) and [TEX](https://github.com/srosanba/shane24/blob/master/src/pcp.tex) files. 
+
+## Should we or shouldn't we move forward with this? 
+
+If we are creating outputs for which there are ultra-strict formatting requirements, then probably not. Conforming to such requirements is not trivial, especially in comparison to Word. The package does have the advantage of binding code and output together, making it easy to change your mind and rewrite vast sections of your paper with little penalty. However, the learning curve for formatting requirements should be taken into account before venturing down this path. 
