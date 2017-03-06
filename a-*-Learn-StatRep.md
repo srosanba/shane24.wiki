@@ -18,10 +18,18 @@ Applications would include:
 
 Initial investigation would be to see how long it takes to write the world's simplest paper from scratch. Eventual goal is to determine how complicated it would be to teach others at Rho how to use the package. For instance, if it was just for creating SUG papers, could a template be provided from which papers could easily be written?
 
-## Overview
+## Links
 
 Home page for [StatRep](http://support.sas.com/rnd/app/papers/statrep.html).
 
 StatRep [manual](http://support.sas.com/rnd/app/papers/statrep/statrepmanual.pdf).
 
 Link to [Arnold/Kuhfeld paper](http://support.sas.com/resources/papers/proceedings12/324-2012.pdf).
+
+Link to SAS Communities page on [TeX and LaTeX](http://www.sascommunity.org/wiki/TeX_and_LaTeX).
+
+Michelle Krummel's *excellent* tutorials on [youtube](https://www.youtube.com/user/mrskrummel).
+
+## Progress
+
+In one shane24/graphcis24 session I was able to install the necessary software, learn enough LaTeX to be dangerous, and draft the first 1.25 pages of a SESUG paper. 
