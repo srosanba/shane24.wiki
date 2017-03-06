@@ -37,3 +37,5 @@ In one shane24/graphcis24 session I was able to install the necessary software, 
 ## Should we or shouldn't we move forward with this? 
 
 If we are creating outputs for which there are ultra-strict formatting requirements, then probably not. Conforming to such requirements is not trivial, especially in comparison to Word. The package does have the advantage of binding code and output together, making it easy to change your mind and rewrite vast sections of your paper with little penalty. However, the learning curve for formatting requirements should be taken into account before venturing down this path. 
+
+I could imagine being able to create conference-specific seed documents from which papers could be written. I could also image folks using this package when trying to generate output that isn't (yet) meant for publication. 
