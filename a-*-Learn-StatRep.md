@@ -26,7 +26,7 @@ StatRep [manual](http://support.sas.com/rnd/app/papers/statrep/statrepmanual.pdf
 
 Link to [Arnold/Kuhfeld paper](http://support.sas.com/resources/papers/proceedings12/324-2012.pdf).
 
-Link to SAS Communities page on [TeX and LaTeX](http://www.sascommunity.org/wiki/TeX_and_LaTeX).
+Link to SAS Community page on [TeX and LaTeX](http://www.sascommunity.org/wiki/TeX_and_LaTeX).
 
 Michelle Krummel's *excellent* tutorials on [youtube](https://www.youtube.com/user/mrskrummel).
 
@@ -40,3 +40,9 @@ In one shane24/graphcis24 session I was able to install the necessary software, 
 * I could imagine being able to create conference-specific seed documents from which papers could be written (there appears to be a SAS Communities page devoted to this).  
 * I could also image folks using this package when trying to generate output that isn't (yet) meant for publication.
 * If we are creating outputs for which there are ultra-strict formatting requirements (e.g., papers going to journals?), then this might not be the best choice. Conforming to ultra-strict requirements does not appear to be trivial, especially in comparison to Word.
+
+## Tentative Plan
+
+JW advises to present what I've learned so far to RhoSUG. 
+
+Additionally, I would like to spend another day or two playing around with this to see if I could make a wiki that includes install instructions and sample TEX files for (1) a beginner example and (2) a SUG paper. The SAS Community link above will be key in item (2).
