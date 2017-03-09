@@ -25,22 +25,22 @@ Get atom [here](https://atom.io/). Once atom has been installed, close all tabs.
 Now we start customizing the settings (File > Settings).
 
 1. Editor  
-  a. Scroll Past End  
-  b. Show Indent Guide  
-  c. Soft Wrap  
-  d. Tab Length = 3  
-  e. Tab Type = soft
+  1. Scroll Past End  
+  1. Show Indent Guide  
+  1. Soft Wrap  
+  1. Tab Length = 3  
+  1. Tab Type = soft
 1. Keybindings  
-  a. 100+ key combos - its overwhelming
+  1. 100+ key combos - its overwhelming
 1. Themes  
-  a. Several pre-installed options  
-  b. More options available under Install
+  1. Several pre-installed options  
+  1. More options available under Install
 1. Install  
-  a. Search for markdown, install markdown-preview-plus  
-    i. Check Use GitHub.com style  
-    ii. In Settings > Packages, search for and disable markdown-preview (non-plus version)  
-    iii. Press Ctrl+Shift+M again.  
-  b. Search for sublime, install sublime-style-column-selection  
-  c. Search for git, install git-plus  
-    i. Pretty highlighting for edited files  
-    ii. Check out the documentation for making this package *actually* useful (read, I still use Desktop to commit/sync my edits)  
+  1. Search for markdown, install markdown-preview-plus  
+    1. Check Use GitHub.com style  
+    1. In Settings > Packages, search for and disable markdown-preview (non-plus version)  
+    1. Press Ctrl+Shift+M again.  
+  1. Search for sublime, install sublime-style-column-selection  
+  1. Search for git, install git-plus  
+    1. Pretty highlighting for edited files  
+    1. Check out the documentation for making this package *actually* useful (read, I still use Desktop to commit/sync my edits)  
