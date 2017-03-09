@@ -36,3 +36,5 @@ Now we start customizing the settings (File > Settings).
     iii. Press Ctrl+Shift+M again.
   b. Search for sublime, install sublime-style-column-selection  
   c. Search for git, install git-plus  
+    i. Pretty highlighting for edited files  
+    ii. Check out the documentation for making this actually useful (read, I still use Desktop to commit/sync my edits)  
