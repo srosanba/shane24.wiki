@@ -17,18 +17,22 @@ Once installed, close everything except for Settings.
 1. Close Settings
 1. Press Ctrl+Shift+M
 
+Now we start customizing the settings (File > Settings).
+
 1. Editor  
-  a. Check Scroll Past End  
-  b. Check Show Indent Guide  
-  c. Check Soft Wrap  
-  d. Set Tab Type to soft
-1. Keybindings
-  a. Look at all that stuff
+  a. Scroll Past End  
+  b. Show Indent Guide  
+  c. Soft Wrap  
+  d. Tab Type = soft
+1. Keybindings  
+  a. 100+ key combos - its overwhelming
 1. Themes  
-  a. Several pre-installed
+  a. Several pre-installed options  
+  b. More options available under Install
 1. Install  
-  a. Search for sublime, install sublime-style-column-selection  
-  b. Search for git, install git-plus  
-  c. Search for markdown, install markdown-preview-plus  
+  a. Search for markdown, install markdown-preview-plus  
     i. Check Use GitHub.com style  
-    ii. In Settings > Packages, search for and disable markdown-preview (non-plus version)
+    ii. In Settings > Packages, search for and disable markdown-preview (non-plus version)  
+    iii. Press Ctrl+Shift+M again.
+  b. Search for sublime, install sublime-style-column-selection  
+  c. Search for git, install git-plus  
