@@ -19,7 +19,7 @@ Get atom [here](https://atom.io/). Once atom has been installed, close all tabs.
 1. Close Settings.
 1. Press Ctrl+Shift+M.
 1. Drag middle divider left and right.
-1. Make some ReadMe edits and watch the magic happen.
+1. Make some ReadMe edits and :boom:.
 1. Open one of your images.
 
 Now we start customizing the settings (File > Settings).
@@ -31,7 +31,7 @@ Now we start customizing the settings (File > Settings).
   1. Tab Length = 3  
   1. Tab Type = soft
 1. Keybindings  
-  1. 100+ key combos - its overwhelming
+  1. 100+ key combos :dizzy_face:
 1. Themes  
   1. Several pre-installed options  
   1. More options available under Install
