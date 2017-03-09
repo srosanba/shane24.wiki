@@ -39,7 +39,7 @@ Now we start customizing the settings (File > Settings).
   a. Search for markdown, install markdown-preview-plus  
     i. Check Use GitHub.com style  
     ii. In Settings > Packages, search for and disable markdown-preview (non-plus version)  
-    iii. Press Ctrl+Shift+M again.
+    iii. Press Ctrl+Shift+M again.  
   b. Search for sublime, install sublime-style-column-selection  
   c. Search for git, install git-plus  
     i. Pretty highlighting for edited files  
