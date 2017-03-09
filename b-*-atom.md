@@ -46,3 +46,4 @@ Now we start customizing the settings (File > Settings).
   1. Search for git, install git-plus  
     1. Pretty highlighting for edited files.  
     1. Check out the documentation for making this package *actually* useful (read, I still use Desktop to commit/sync my edits).  
+    1. Or check out this [tutorial](https://www.youtube.com/watch?v=7Id1_VfbEKo) on the YouTube.
