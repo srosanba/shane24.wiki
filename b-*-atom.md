@@ -12,7 +12,7 @@ A quick walk-through of key features (as judged by yours truly) is included belo
 
 Before you get started, clone a GitHub repository to your desktop. Make sure the selected repository has at least a ReadMe and some images.
 
-Get atom [here](https://atom.io/). Once atom has been installed, close all tabs. 
+Get atom [here](https://atom.io/). Once atom has been installed, launch the app and close all tabs (Welcome, Settings, etc.). 
 
 1. Open the ReadMe file.
 1. Right-click on the ReadMe tab and select Split Right.
