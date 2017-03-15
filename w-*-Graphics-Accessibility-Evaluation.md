@@ -8,4 +8,4 @@ NIH has accessibility guidelines related to colorblind, visually impaired, etc. 
 
 ## Six Seconds of Googling...
 
-This [paper](https://ocio.nih.gov/ITGovPolicy/NIH508/Pages/508-Refresh.aspx) from SAS author Glen Walker nicely summarizes Section 508 compliance in SAS.
+This [paper](https://support.sas.com/resources/papers/proceedings16/SAS5280-2016.pdf) from SAS author Glen Walker nicely summarizes Section 508 compliance in SAS.
