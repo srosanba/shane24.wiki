@@ -14,4 +14,4 @@ SAS Enterprise Miner: [Fact Sheet](https://www.sas.com/content/dam/SAS/en_us/doc
 
 SAS Business Intelligence for Midsize Business: [Fact Sheet](https://www.sas.com/content/dam/SAS/en_us/doc/factsheet/bi-smb-105377.pdf)
 
-SAS Visual Analytics (which Rho has): [Fact Sheet](https://www.sas.com/content/dam/SAS/en_us/doc/factsheet/sas-visual-analytics-105682.pdf)
+SAS Visual Analytics (**which Rho has**): [Fact Sheet](https://www.sas.com/content/dam/SAS/en_us/doc/factsheet/sas-visual-analytics-105682.pdf)
