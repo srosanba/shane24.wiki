@@ -14,11 +14,14 @@ Before you get started, clone a GitHub repository to your desktop. Make sure the
 
 Get atom [here](https://atom.io/). Once atom has been installed, launch the app and close all tabs (Welcome, Settings, etc.). 
 
-1. Open the ReadMe file.
+1. Select File > Add Project Folder > {select top folder from repo}
+1. Double-click the ReadMe file.
+1. Open another file.
+1. Grab the tab for one of the files and drag it around the screen. 
 1. Right-click on the ReadMe tab and select Split Right.
 1. Press Ctrl+Shift+M.
 1. Drag middle divider left and right.
-1. Make some ReadMe edits and :boom:.
+1. Make some ReadMe edits and :boom:.  
 1. Open one of your images.
 
 Now we start customizing the settings (File > Settings).
