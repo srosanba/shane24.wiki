@@ -26,18 +26,18 @@ Get atom [here](https://atom.io/). Once atom has been installed, launch the app 
 
 Now we start customizing the settings (File > Settings).
 
-1. Editor  
+1. **Editor**  
   1. Scroll Past End  
   1. Show Indent Guide  
   1. Soft Wrap  
   1. Tab Length = 3  
   1. Tab Type = soft
-1. Keybindings  
+1. **Keybindings**  
   1. 100+ key combos :dizzy_face:
-1. Themes  
+1. **Themes**  
   1. Several pre-installed options  
   1. More options available under Install
-1. Install  
+1. **Install**  
   1. Search for markdown, install markdown-preview-plus  
     1. Check Use GitHub.com style.  
     1. In Settings > Packages, search for and disable markdown-preview (non-plus version).  
