@@ -21,7 +21,7 @@ Get atom [here](https://atom.io/). Once atom has been installed, launch the app 
 1. Right-click on the ReadMe tab and select Split Right.
 1. Press Ctrl+Shift+M.
 1. Drag middle divider left and right.
-1. Make some ReadMe edits and :boom:.  
+1. Make some ReadMe edits and :boom:.
 1. Open one of your images.
 
 Now we start customizing the settings (File > Settings).
