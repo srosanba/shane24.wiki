@@ -27,25 +27,25 @@ Get atom [here](https://atom.io/). Once atom has been installed, launch the app 
 Now we start customizing the settings (File > Settings).
 
 1. **Editor**  
-  1. Scroll Past End  
-  1. Show Indent Guide  
-  1. Soft Wrap  
-  1. Tab Length = 3  
-  1. Tab Type = soft
+   1. Scroll Past End  
+   1. Show Indent Guide  
+   1. Soft Wrap  
+   1. Tab Length = 3  
+   1. Tab Type = soft
 1. **Keybindings**  
-  1. 100+ key combos :dizzy_face:
+   1. 100+ key combos :dizzy_face:
 1. **Themes**  
-  1. Several pre-installed options  
-  1. More options available under Install
+   1. Several pre-installed options  
+   1. More options available under Install
 1. **Install**  
-  1. Search for markdown, install markdown-preview-plus  
-    1. Check Use GitHub.com style.  
-    1. In Settings > Packages, search for and disable markdown-preview (non-plus version).  
-    1. Press Ctrl+Shift+M again.  
-  1. Search for sublime, install sublime-style-column-selection  
-    1. Press Ctrl and click on several different lines.  
-    1. Press Alt and select a block. Then use arrow keys to move about.
-  1. Search for git, install git-plus  
-    1. Pretty highlighting for edited files.  
-    1. Check out the documentation for making this package *actually* useful (read, I still use Desktop to commit/sync my edits).  
-    1. Or check out this [tutorial](https://www.youtube.com/watch?v=7Id1_VfbEKo) on the YouTube.
+   1. Search for markdown, install markdown-preview-plus  
+      1. Check Use GitHub.com style.  
+      1. In Settings > Packages, search for and disable markdown-preview (non-plus version).  
+      1. Press Ctrl+Shift+M again.  
+   1. Search for sublime, install sublime-style-column-selection  
+      1. Press Ctrl and click on several different lines.  
+      1. Press Alt and select a block. Then use arrow keys to move about.
+   1. Search for git, install git-plus  
+      1. Pretty highlighting for edited files.  
+      1. Check out the documentation for making this package *actually* useful (read, I still use Desktop to commit/sync my edits).  
+      1. Or check out this [tutorial](https://www.youtube.com/watch?v=7Id1_VfbEKo) on the YouTube.
