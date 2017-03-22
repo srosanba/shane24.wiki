@@ -42,7 +42,7 @@ Unfortunately, with the new renderer, the above markdown produces an ordinary li
 1. next item
 1. final item
 
-The workaround is to put three spaces for each level. The logic is that the list content is indented three spaces (numeral 1, period, space), so subitems need to be indented three spaces as well.
+The workaround is to put three spaces for each level. The logic is that the text "first level" is indented three spaces (numeral, period, space), so subitems of "first level" need to be indented three spaces.
 
 ```
 1. first level
