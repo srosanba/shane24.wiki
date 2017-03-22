@@ -70,4 +70,4 @@ However, this **will** work.
 
 `[Getting Started]{Getting-Started)`
 
-Note the addition of the dash. Github replaces spaces with dashes when constructing URLs. They do some other substitutions for certain special characters. The safest approach seems to be to copy the tail end of the relative URL from the address bar (vs. trying to guess how Github will construct the URL). 
+Note the addition of the dash. Github replaces spaces with dashes when constructing URLs. Github does some other substitutions for certain special characters (e.g., `[` becomes `%5B`). The **safest approach** seems to be to copy the tail end of the relative URL directly from the address bar. Note that what you see is not actually what you get. The address bar converts `%5B` to `[` when rendering the URL. Actually use Copy/Paste to achieve desired results.
