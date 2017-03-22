@@ -71,3 +71,28 @@ However, this **will** work.
 `[Getting Started]{Getting-Started)`
 
 Note the addition of the dash. Github replaces spaces with dashes when constructing URLs. Github does some other substitutions for certain special characters (e.g., `[` becomes `%5B`). The **safest approach** seems to be to copy the tail end of the relative URL directly from the address bar. Note that what you see is not actually what you get. The address bar converts `%5B` to `[` when rendering the URL. Actually use Copy/Paste to achieve desired results.
+
+## Within Page TOC
+
+When creating a within page TOC, you begin by putting the following at the top of the page.
+
+`1. <a href="#Overview">Overview</a>`
+
+Further down the page you then put a landing place for the link.
+
+`<a name="Overview"/>`
+
+It used to work to have the subsequent header on the very next line of the MD file.
+
+```
+<a name="Overview"/>
+## Overview
+```
+
+However, this no longer preserves the header2 formatting of the second line. You now have to add a blank line between the two lines.
+
+```
+<a name="Overview"/>
+
+## Overview
+```
