@@ -59,3 +59,15 @@ The workaround is to put three spaces for each level. The logic is that the text
       1. third level
 1. next item
 1. final item
+
+## Relative URLs
+
+Relative URLs still work, unless they have spaces in them. This will **not** work.
+
+`[Getting Started]{Getting Started)`
+
+However, this **will** work.
+
+`[Getting Started]{Getting-Started)`
+
+Note the addition of the dash. Github replaces spaces with dashes when constructing URLs. They do some other substitutions for certain special characters. The safest approach seems to be to copy the tail end of the relative URL from the address bar (vs. trying to guess how Github will construct the URL). 
