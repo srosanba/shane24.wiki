@@ -2,7 +2,7 @@
 
 With Github's change to CommonMark as the renderer of choice for markdown files, the following changes will be necessary in your markdown files.
 
-### Sublists
+## Sublists
 
 For unordered lists, things still work as before. You indent two spaces for each sublevel that you want to see.
 
