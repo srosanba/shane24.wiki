@@ -76,7 +76,7 @@ Note the addition of the dash. Github replaces spaces with dashes when construct
 
 ## Within-page TOC
 
-When creating a within page TOC, you begin by putting the following at the top of the page.
+When creating a within-page TOC, you begin by putting the following at the top of the page.
 
 `1. <a href="#Overview">Overview</a>`
 
