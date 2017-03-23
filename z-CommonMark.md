@@ -95,9 +95,9 @@ However, this no longer preserves the header2 formatting of the second line.
 
 <a name="Overview"/>
 ## Overview
-
 <br>
-You now have to add a blank line between the two lines.
+<br>
+You now have to add a blank line between the two lines to get what you're after.
 
 ```
 <a name="Overview"/>
