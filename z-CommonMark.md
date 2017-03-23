@@ -42,7 +42,7 @@ Unfortunately, with the new renderer, the above markdown produces an ordinary li
 1. next item
 1. final item
 
-The workaround is to put three spaces for each level. The logic is that the text "first level" is indented three spaces (numeral, period, space), so subitems of "first level" need to be indented three spaces.
+The workaround is to put three spaces for each level. 
 
 ```
 1. first level
@@ -52,6 +52,8 @@ The workaround is to put three spaces for each level. The logic is that the text
 1. next item
 1. final item
 ```
+
+The logic is that the text "first level" is indented three spaces (numeral, period, space), so subitems of "first level" need to be indented three spaces.
 
 1. first level
    1. second level
@@ -64,11 +66,11 @@ The workaround is to put three spaces for each level. The logic is that the text
 
 Relative URLs still work, unless they have spaces in them. This will **not** work.
 
-`[Getting Started]{Getting Started)`
+`[Getting Started](Getting Started)`
 
 However, this **will** work.
 
-`[Getting Started]{Getting-Started)`
+`[Getting Started](Getting-Started)`
 
 Note the addition of the dash. Github replaces spaces with dashes when constructing URLs. Github does some other substitutions for certain special characters (e.g., `[` becomes `%5B`). The **safest approach** seems to be to copy the tail end of the relative URL directly from the address bar. Note that what you see is not actually what you get. The address bar converts `%5B` to `[` when rendering the URL. Actually use Copy/Paste to achieve desired results.
 
