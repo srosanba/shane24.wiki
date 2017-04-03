@@ -46,3 +46,7 @@ In one shane24/graphcis24 session I was able to install the necessary software, 
 JW advises to present what I've learned so far to RhoSUG. 
 
 Additionally, I would like to spend another day or two playing around with this to see if I could make a wiki that includes install instructions and sample TEX files for (1) a beginner example and (2) a SUG paper. The SAS Community link above will be key in item (2).
+
+## Conclusion
+
+A repository was created ([sas-statrep](https://github.com/srosanba/sas-statrep)) containing "Streamlined instructions for getting started with the StatRep package."
