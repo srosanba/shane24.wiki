@@ -22,3 +22,23 @@ Current understanding is that we want this to be granular, perhaps even based on
    1. Most studies
 1. Omnipresent
    1. Every study
+
+## Data Types
+
+1. Continuous outcomes
+   1. Labs, Vitals, ECGs
+1. Occurrence data
+   1. AE, CM
+1. Time to event
+   1. Survival, progression
+1. Proportion
+   1. Responder
+
+## Plot Types
+
+1. Means over time
+1. KM plot
+1. Forest plot
+1. Swimmer plot
+1. Histogram
+1. Bar chart
