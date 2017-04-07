@@ -19,3 +19,7 @@ Agustin Calatroni
 # Knee Jerk Reaction
 
 But I *just* went through the headache of learning StatRep/LaTeX...
+
+# Getting Started
+
+* Installed Anaconda.
