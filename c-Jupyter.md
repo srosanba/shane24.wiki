@@ -23,3 +23,6 @@ But I *just* went through the headache of learning StatRep/LaTeX...
 # Getting Started
 
 * Installed Anaconda.
+* Opened a SAS Notebook in Jupyter, wrote some code, it bombed.
+  * Likely a config issue, with Jupyter not being able to communicate with our SAS Grid.
+  * No clue how to begin troubleshooting. I give up. 
