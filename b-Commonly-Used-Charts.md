@@ -15,13 +15,13 @@ Current understanding is that we want this to be granular, perhaps even based on
 1. Infrequent
    1. More than twice
 1. Somewhat common
-   1. Quarter of studies
+   1. `>=10%` of studies
 1. Common
-   1. Half of studies
+   1. `>=25%` of studies
 1. Very common
-   1. Most studies
+   1. `>=50%` of studies
 1. Omnipresent
-   1. Every study
+   1. Nearly every study
 
 ## Data Types
 
