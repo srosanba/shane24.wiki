@@ -1,0 +1,1 @@
+SharePoint post, or something, about the innovative churn of the skunk works. 
